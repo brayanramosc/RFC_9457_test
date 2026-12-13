@@ -1,0 +1,7 @@
+{
+  "INSUFFICIENT_FUNDS": "Insufficient funds. You have {{balance}}, but you need {{required}}.",
+  "VALIDATION_EMAIL_INVALID": "The email address format is invalid.",
+  "ORDER_ALREADY_PAID": "This order has already been paid.",
+  "INTERNAL_SERVER_ERROR": "A technical issue occurred.",
+  "DEFAULT": "We couldn't complete your request at this time."
+}

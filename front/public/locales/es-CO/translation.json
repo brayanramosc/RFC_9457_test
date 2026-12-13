@@ -1,0 +1,6 @@
+{
+  "welcome": "Bienvenido",
+  "payWithInsufficientFunds": "Pagar con fondos insuficientes",
+  "payPaidOrder": "Pagar orden que ha sido pagada",
+  "payWithEnoughFunds": "Pagar correctamente"
+}
